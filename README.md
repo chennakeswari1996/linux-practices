@@ -1,0 +1,2 @@
+# linux-practices
+devops course
